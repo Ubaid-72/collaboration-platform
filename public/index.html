@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Intern Collaboration Platform</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      font-family: "Segoe UI", sans-serif;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .card {
+      width: 380px;
+      background: white;
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #667eea;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background: #5a67d8;
+    }
+
+    .switch {
+      text-align: center;
+      margin-top: 15px;
+      color: #555;
+      cursor: pointer;
+    }
+
+    #msg {
+      text-align: center;
+      margin-top: 10px;
+      color: red;
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+
+    <!-- REGISTER -->
+    <div id="registerBox">
+      <h2>Create Account</h2>
+      <input id="rName" placeholder="Full Name">
+      <input id="rEmail" placeholder="Email">
+      <input id="rPassword" type="password" placeholder="Password">
+      <button onclick="register()">Register</button>
+      <div class="switch" onclick="toggle()">Already have an account? Login</div>
+    </div>
+
+    <!-- LOGIN -->
+    <div id="loginBox" class="hidden">
+      <h2>Welcome Back</h2>
+      <input id="lEmail" placeholder="Email">
+      <input id="lPassword" type="password" placeholder="Password">
+      <button onclick="login()">Login</button>
+      <div class="switch" onclick="toggle()">New user? Register</div>
+    </div>
+
+    <p id="msg"></p>
+
+  </div>
+
+  <script src="script.js"></script>
+
+  <script>
+    function toggle() {
+      document.getElementById("registerBox").classList.toggle("hidden");
+      document.getElementById("loginBox").classList.toggle("hidden");
+      document.getElementById("msg").textContent = "";
+    }
+  </script>
+
+</body>
+</html>

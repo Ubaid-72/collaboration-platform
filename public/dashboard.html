@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", sans-serif;
+      background: #f4f6fb;
+    }
+
+    header {
+      background: #667eea;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 22px;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    .add-task {
+      display: flex;
+      gap: 10px;
+    }
+
+    input {
+      flex: 1;
+      padding: 12px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      padding: 12px 18px;
+      background: #667eea;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .task {
+      margin-top: 15px;
+      padding: 12px;
+      background: #f1f3f9;
+      border-radius: 6px;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .logout {
+      margin-top: 25px;
+      background: #dc3545;
+      width: 100%;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    Intern Collaboration Dashboard
+  </header>
+
+  <div class="container">
+    <h3>Your Tasks</h3>
+
+    <div class="add-task">
+      <input id="taskTitle" placeholder="Enter new task">
+      <button onclick="addTask()">Add</button>
+    </div>
+
+    <div id="tasks"></div>
+
+    <button class="logout" onclick="logout()">Logout</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
